@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cultural Caravan</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">Interactive Learning Deck</p>
+          <h1>Cultural Caravan</h1>
+        </div>
+        <div class="topbar-tools">
+          <div class="progress-wrap" aria-label="Slide progress">
+            <div class="progress-bar">
+              <div class="progress-fill" id="progress-fill"></div>
+            </div>
+            <span id="progress-text">1 / 8</span>
+          </div>
+          <button class="ghost-button" id="surprise-button" type="button">
+            Surprise Me
+          </button>
+        </div>
+      </header>
+
+      <main class="deck" aria-live="polite">
+        <section class="slide is-active" data-slide="0" data-theme="intro">
+          <div class="slide-copy hero-copy">
+            <p class="slide-tag">Welcome explorers</p>
+            <h2>Travel through Pakistan, Iran, and Afghanistan</h2>
+            <p class="lead">
+              Meet inventors, poets, foods, festivals, and landmarks from three
+              neighboring countries with deep histories and vibrant cultures.
+            </p>
+            <div class="hero-badges">
+              <button class="hero-badge" type="button" data-target-slide="1">History</button>
+              <button class="hero-badge" type="button" data-target-slide="5" data-media-target-index="4">Music</button>
+              <button class="hero-badge" type="button" data-target-slide="5" data-media-target-index="2">Food</button>
+              <button class="hero-badge" type="button" data-target-slide="4">Languages</button>
+            </div>
+          </div>
+          <div class="hero-map">
+            <button class="map-card pakistan map-link" type="button" data-target-slide="1">
+              <h3>Pakistan</h3>
+              <p>Mohenjo-daro, truck art, dhol rhythms, and colorful city traditions.</p>
+            </button>
+            <button class="map-card iran map-link" type="button" data-target-slide="2">
+              <h3>Iran</h3>
+              <p>Poetry, Isfahan bridges, wrestling, football, and Nowruz celebrations.</p>
+            </button>
+            <button class="map-card afghanistan map-link" type="button" data-target-slide="3">
+              <h3>Afghanistan</h3>
+              <p>Kabul River, kite flying, carpet craft, buzkashi, and mountain valley life.</p>
+            </button>
+          </div>
+        </section>
+
+        <section class="slide" data-slide="1" data-theme="pakistan">
+          <div class="slide-copy">
+            <p class="slide-tag">Country 1</p>
+            <h2>Pakistan: Rivers, cities, and colorful traditions</h2>
+            <p class="lead">
+              Pakistan is home to one of the world’s earliest urban societies,
+              the Indus Valley Civilization, and today it has many languages,
+              landscapes, and artistic traditions.
+            </p>
+            <div class="fact-grid">
+              <article class="fact-card">
+                <h3>History Spark</h3>
+                <p>Mohenjo-daro was a planned ancient city built over 4,000 years ago.</p>
+              </article>
+              <article class="fact-card">
+                <h3>Culture Spark</h3>
+                <p>Decorated trucks turn roads into moving art galleries.</p>
+              </article>
+              <article class="fact-card">
+                <h3>Try This</h3>
+                <p>Tap the cards below to reveal famous symbols and sounds.</p>
+              </article>
+            </div>
+            <div class="photo-rail">
+              <figure class="photo-card">
+                <img
+                  src="./pakistan/images/truck-art-finished.jpg"
+                  alt="Brightly painted truck art in Pakistan"
+                  loading="lazy"
+                />
+                <figcaption>Truck art turns everyday travel into moving color.</figcaption>
+              </figure>
+              <figure class="photo-card">
+                <img
+                  src="./pakistan/images/mohenjo-daro.jpg"
+                  alt="Excavated ruins of Mohenjo-daro in Pakistan"
+                  loading="lazy"
+                />
+                <figcaption>Mohenjo-daro is one of the world’s earliest planned cities.</figcaption>
+              </figure>
+              <figure class="photo-card">
+                <img
+                  src="./pakistan/images/biryani.jpg"
+                  alt="Biryani from Pakistan"
+                  loading="lazy"
+                />
+                <figcaption>Biryani brings in food, spices, and shared meals.</figcaption>
+              </figure>
+              <figure class="photo-card">
+                <img
+                  src="./pakistan/images/cricket.jpg"
+                  alt="Cricket in Pakistan"
+                  loading="lazy"
+                />
+                <figcaption>Cricket is one of the country’s best-known sports.</figcaption>
+              </figure>
+            </div>
+          </div>
+          <div class="interactive-stack">
+            <div class="flip-grid">
+              <button class="flip-card" type="button">
+                <span class="flip-front">Food</span>
+                <span class="flip-back">Biryani is a beloved rice dish with spices and layers of flavor.</span>
+              </button>
+              <button class="flip-card" type="button">
+                <span class="flip-front">Sport</span>
+                <span class="flip-back">Cricket is one of the most popular sports across the country.</span>
+              </button>
+              <button class="flip-card" type="button">
+                <span class="flip-front">Art</span>
+                <span class="flip-back">Truck art uses flowers, birds, mirrors, and bright painted patterns.</span>
+              </button>
+              <button class="flip-card" type="button">
+                <span class="flip-front">Nature</span>
+                <span class="flip-back">Pakistan includes deserts, plains, and some of the world’s highest mountains.</span>
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <section class="slide" data-slide="2" data-theme="iran">
+          <div class="slide-copy">
+            <p class="slide-tag">Country 2</p>
+            <h2>Iran: Poetry, patterns, and spring celebrations</h2>
+            <p class="lead">
+              Iran has a long history stretching back to ancient Persia. It is
+              known for poetry, science, architecture, gardens, and the joyful
+              New Year celebration called Nowruz.
+            </p>
+            <p class="lead">
+              Poetry remains a living part of Iranian culture, with verses often
+              shared aloud at gatherings, celebrations, and quiet moments of reflection.
+            </p>
+            <div class="timeline">
+              <article class="timeline-stop">
+                <span>Ancient Persia</span>
+                <p>Great cities and empires grew here thousands of years ago.</p>
+              </article>
+              <article class="timeline-stop">
+                <span>Poetry</span>
+                <p>Poets like Hafez and Rumi are read for rhythm, imagery, and ideas about love, wonder, and reflection.</p>
+              </article>
+              <article class="timeline-stop">
+                <span>Sport</span>
+                <p>Iran is known internationally for wrestling medals and for football followed by fans across the country.</p>
+              </article>
+              <article class="timeline-stop">
+                <span>Nowruz</span>
+                <p>Families gather in spring for a fresh start and symbolic foods.</p>
+              </article>
+            </div>
+            <div class="photo-rail">
+              <figure class="photo-card">
+                <img
+                  src="./iran/images/persepolis-preview.png"
+                  alt="Persepolis in Iran"
+                  loading="lazy"
+                />
+                <figcaption>Persepolis is known for ancient Persian history, monumental stone platforms, and ceremonial architecture.</figcaption>
+              </figure>
+              <figure class="photo-card">
+                <img
+                  src="./iran/images/freedom-tower.jpg"
+                  alt="Freedom Tower in Tehran, Iran"
+                  loading="lazy"
+                />
+                <figcaption>Freedom Tower is one of Tehran’s best-known modern landmarks.</figcaption>
+              </figure>
+              <figure class="photo-card">
+                <img
+                  src="./iran/images/hafez-shiraz.jpg"
+                  alt="Hafez memorial in Shiraz, Iran"
+                  loading="lazy"
+                />
+                <figcaption>Hafez keeps poetry at the center of Iran’s cultural story.</figcaption>
+              </figure>
+              <figure class="photo-card">
+                <img
+                  src="./iran/images/kashan-bathhouse-preview.png"
+                  alt="Historic bathhouse interior in Kashan, Iran"
+                  loading="lazy"
+                />
+                <figcaption>The bathhouse in Kashan highlights ornament, geometry, and public architecture.</figcaption>
+              </figure>
+              <figure class="photo-card">
+                <img
+                  src="./iran/images/kashan-bathhouse-exterior.png"
+                  alt="Historic exterior architecture in Kashan, Iran"
+                  loading="lazy"
+                />
+                <figcaption>The exterior view from Kashan shows arches, rooftops, and geometric design.</figcaption>
+              </figure>
+            </div>
+          </div>
+          <div class="interactive-stack">
+            <div class="pattern-board">
+              <button class="pattern-tile" type="button" data-detail="Isfahan is known for elegant bridges, courtyards, and city spaces that combine beauty with everyday use.">Isfahan</button>
+              <button class="pattern-tile" type="button" data-detail="Poetry is often memorized, recited, and shared, and poets like Hafez and Rumi remain part of everyday cultural life.">Poetry</button>
+              <button class="pattern-tile" type="button" data-detail="Wrestling has deep roots in Iranian sporting culture, and football is another major sport followed across the country.">Sports</button>
+              <button class="pattern-tile" type="button" data-detail="Persian gardens are designed to feel balanced, peaceful, and full of water and shade.">Gardens</button>
+              <button class="pattern-tile" type="button" data-detail="Nowruz celebrations often include spring cleaning, family visits, and a table of symbolic objects.">Nowruz</button>
+            </div>
+            <div class="detail-panel" id="iran-detail-panel">
+              <h3>Tap a tile</h3>
+              <p>Learn one quick cultural clue at a time.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="slide" data-slide="3" data-theme="afghanistan">
+          <div class="slide-copy">
+            <p class="slide-tag">Country 3</p>
+            <h2>Afghanistan: Mountain routes, stories, and craftsmanship</h2>
+            <p class="lead">
+              Afghanistan has long connected regions across Asia. Its culture
+              includes storytelling, textiles, music, kite flying, and strong
+              traditions shaped by valleys, cities, and mountain life.
+            </p>
+            <div class="fact-grid">
+              <article class="fact-card">
+                <h3>Silk Road Link</h3>
+                <p>Travelers and traders once crossed through Afghanistan on major routes.</p>
+              </article>
+              <article class="fact-card">
+                <h3>Craft</h3>
+                <p>Handwoven carpets can include symbolic shapes and regional patterns.</p>
+              </article>
+              <article class="fact-card">
+                <h3>Celebration</h3>
+                <p>Kite flying is a joyful tradition shared across many communities.</p>
+              </article>
+              <article class="fact-card">
+                <h3>Sport</h3>
+                <p>Buzkashi is a traditional horse sport, and cricket has also become an important modern sport for Afghanistan.</p>
+              </article>
+            </div>
+            <div class="photo-rail">
+              <figure class="photo-card">
+                <img
+                  src="./afghanistan/images/kabul-river.jpg"
+                  alt="Kabul River in Afghanistan"
+                  loading="lazy"
+                />
+                <figcaption>The Kabul River has helped shape trade, travel, and city life.</figcaption>
+              </figure>
+              <figure class="photo-card">
+                <img
+                  src="./afghanistan/images/carpet-craft.jpg"
+                  alt="Carpet craft in Afghanistan"
+                  loading="lazy"
+                />
+                <figcaption>Carpet craft highlights weaving, color, and pattern.</figcaption>
+              </figure>
+              <figure class="photo-card">
+                <img
+                  src="./afghanistan/images/buzkashi.jpg"
+                  alt="Buzkashi in Afghanistan"
+                  loading="lazy"
+                />
+                <figcaption>Buzkashi is one of Afghanistan’s best-known traditional sports.</figcaption>
+              </figure>
+              <figure class="photo-card">
+                <img
+                  src="./afghanistan/images/cricket.jpg"
+                  alt="Afghanistan cricket"
+                  loading="lazy"
+                />
+                <figcaption>Cricket is one of Afghanistan’s major modern international sports.</figcaption>
+              </figure>
+            </div>
+          </div>
+          <div class="interactive-stack">
+            <div class="kite-field">
+              <button class="kite-button" type="button" data-kite="blue">Blue Kite</button>
+              <button class="kite-button" type="button" data-kite="gold">Gold Kite</button>
+              <button class="kite-button" type="button" data-kite="rose">Rose Kite</button>
+            </div>
+            <div class="kite-story" id="kite-story">
+              <h3>Choose a kite</h3>
+              <p>Each one reveals a new detail about Afghan culture.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="slide" data-slide="4" data-theme="compare">
+          <div class="slide-copy">
+            <p class="slide-tag">Shared Connections</p>
+            <h2>What do these countries have in common?</h2>
+            <p class="lead">
+              Pakistan, Iran, and Afghanistan are distinct countries, but they
+              also share centuries of trade, storytelling, music, family
+              traditions, and regional connections.
+            </p>
+          </div>
+          <div class="compare-board">
+            <article class="compare-card">
+              <h3>Mountain Worlds</h3>
+              <p>All three countries include dramatic landscapes and important mountain regions.</p>
+            </article>
+            <article class="compare-card">
+              <h3>Many Languages</h3>
+              <p>People speak different national, regional, and local languages across each country.</p>
+            </article>
+            <article class="compare-card">
+              <h3>Food And Hospitality</h3>
+              <p>Meals, tea, fruit, bread, and shared conversation help bring people together across all three countries.</p>
+            </article>
+            <article class="compare-card">
+              <h3>Creative Arts</h3>
+              <p>Poetry, pattern design, music, and craft traditions all play an important role.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="slide" data-slide="5" data-theme="media">
+          <div class="slide-copy">
+            <p class="slide-tag">Media Lab</p>
+            <h2>See and hear culture in context</h2>
+            <p class="lead">
+              Move through one continuous slideshow of images, sounds, and short
+              motion clips. Each stop adds one visual or sound clue with a short
+              description below.
+            </p>
+          </div>
+          <div class="media-lab">
+            <div class="media-visuals">
+              <figure class="feature-photo-card">
+                <div class="feature-photo-stage">
+                  <button class="media-nav-button" id="media-prev-image" type="button" aria-label="Previous image">
+                    &#8592;
+                  </button>
+                  <img id="media-feature-image" alt="" loading="lazy" />
+                  <div class="media-feature-audio" id="media-feature-audio-panel">
+                    <div class="media-audio-icon" id="media-audio-icon">🎧</div>
+                    <h3 id="media-audio-stage-title">Audio Story</h3>
+                    <p id="media-audio-stage-copy"></p>
+                    <audio id="media-feature-audio" controls preload="metadata"></audio>
+                  </div>
+                  <button class="media-nav-button" id="media-next-image" type="button" aria-label="Next image">
+                    &#8594;
+                  </button>
+                </div>
+                <figcaption id="media-feature-caption"></figcaption>
+              </figure>
+              <div class="media-strip">
+                <div class="media-image-meta">
+                  <span class="media-image-count" id="media-image-count">1 / 10</span>
+                  <p class="media-helper">
+                    Each country now plays as its own chapter with timed images, matching soundtrack, and soft fades.
+                  </p>
+                </div>
+                <div class="media-stage-actions">
+                  <button class="media-action-button" id="media-autoplay-toggle" type="button">
+                    Pause Slideshow
+                  </button>
+                  <button class="media-action-button" id="media-fullscreen-toggle" type="button">
+                    Full Screen
+                  </button>
+                </div>
+                <div class="media-soundtrack-card">
+                  <p class="media-soundtrack-label">Soundtrack</p>
+                  <audio id="media-soundtrack" controls preload="metadata"></audio>
+                </div>
+              </div>
+            </div>
+            <div class="media-player-stack">
+              <details class="media-card credits-card">
+                <summary>Media Credits</summary>
+                <ul id="media-credits"></ul>
+              </details>
+            </div>
+          </div>
+        </section>
+
+        <section class="slide" data-slide="6" data-theme="quiz">
+          <div class="slide-copy">
+            <p class="slide-tag">Mini Challenge</p>
+            <h2>Can you match the clue to the country?</h2>
+            <p class="lead">
+              Match each clue using archaeology, architecture, rivers, and cultural traditions from these countries.
+            </p>
+          </div>
+          <div class="quiz-card">
+            <div class="quiz-confetti" id="quiz-confetti" aria-hidden="true"></div>
+            <p class="quiz-prompt" id="quiz-prompt"></p>
+            <div class="quiz-options" id="quiz-options"></div>
+            <div class="quiz-feedback" id="quiz-feedback">Choose an answer to begin.</div>
+            <div class="quiz-score" id="quiz-score">Score: 0</div>
+            <div class="quiz-actions" id="quiz-actions"></div>
+          </div>
+        </section>
+
+        <section class="slide" data-slide="7" data-theme="outro">
+          <div class="slide-copy">
+            <p class="slide-tag">Your Passport Stamp</p>
+            <h2>Keep exploring with curiosity</h2>
+            <p class="lead">
+              Learning about cultures means noticing similarities, respecting
+              differences, and asking thoughtful questions. The next discovery
+              is yours.
+            </p>
+            <div class="passport-stamps">
+              <span>Pakistan</span>
+              <span>Iran</span>
+              <span>Afghanistan</span>
+            </div>
+          </div>
+          <div class="closing-panel">
+            <h3>Explorer Tips</h3>
+            <ul>
+              <li>Listen for stories from people who know the culture.</li>
+              <li>Look at maps, music, art, and food with respect.</li>
+              <li>Ask what everyday life is like, not just what is famous.</li>
+            </ul>
+          </div>
+        </section>
+      </main>
+
+      <nav class="controls" aria-label="Slide controls">
+        <button id="prev-button" class="nav-button" type="button">Previous</button>
+        <div class="dots" id="dots"></div>
+        <button id="next-button" class="nav-button" type="button">Next</button>
+      </nav>
+    </div>
+
+    <script src="./media-config.js"></script>
+    <script src="./script.js"></script>
+  </body>
+</html>
